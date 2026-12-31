@@ -1,179 +1,53 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-CA">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sweetome Realty - Professional Property Management Services in Vancouver">
-    <title>Our Services | Sweetome Realty</title>
-    
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
-    <!-- Custom CSS -->
-    <link href="../css/style.css" rel="stylesheet">
-    <link href="../css/responsive.css" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our services | Sweetome</title>
+  <meta name="description" content="Explore leasing, tenant screening, rent collection and maintenance services for Greater Vancouver owners and renters.">
+  <meta property="og:title" content="Our services | Sweetome">
+  <meta property="og:description" content="Explore leasing, tenant screening, rent collection and maintenance services for Greater Vancouver owners and renters.">
+  <meta property="og:image" content="https://thesweetome.com/images/linen.jpg">
+  <meta name="theme-color" content="#faf7ef">
+  <link rel="icon" href="../images/icons8-house-16.png">
+  <link rel="stylesheet" href="../css/site.css">
 </head>
-<body>
-    <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="../index.html">
-                <img src="../images/Sweetome_logo-removebg.png" alt="Sweetome Realty Logo" height="60">
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="../index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="services.html">Services</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="rental-request.html">Rental Request</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="about-us.html">About Us</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
+<body class="inside">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="pad" id="top">
+    <a class="brand" href="../index.html" aria-label="Sweetome home"><img src="../images/Sweetome_logo-removebg.png" width="1046" height="238" alt="Sweetome"></a>
+    <button class="toggle" type="button" aria-expanded="false" aria-controls="nav">Menu <svg aria-hidden="true" class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg></button>
+    <nav id="nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../pages/services.html" aria-current="page">Services</a>
+      <a href="../pages/rental-request.html">Rental request</a>
+      <a href="../pages/about-us.html">About us</a>
+      <a href="../pages/about-us.html#contact" class="button mobile">Contact us <svg aria-hidden="true" class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
     </nav>
-
-    <!-- Services Header -->
-    <header class="page-header bg-primary text-white py-5">
-        <div class="container">
-            <h1 class="display-4">Our Services</h1>
-            <p class="lead">Comprehensive property management solutions for owners and tenants</p>
-        </div>
-    </header>
-
-    <!-- Property Owner Services -->
-    <section class="owner-services py-5">
-        <div class="container">
-            <h2 class="text-center mb-5">For Property Owners</h2>
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-4">
-                    <div class="service-card h-100">
-                        <div class="card-icon">
-                            <i class="bi bi-house-check"></i>
-                        </div>
-                        <h3>Property Marketing</h3>
-                        <ul class="list-unstyled">
-                            <li>Professional photography</li>
-                            <li>Strategic listing placement</li>
-                            <li>Virtual tours</li>
-                            <li>Social media promotion</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <div class="service-card h-100">
-                        <div class="card-icon">
-                            <i class="bi bi-people"></i>
-                        </div>
-                        <h3>Tenant Screening</h3>
-                        <ul class="list-unstyled">
-                            <li>Credit checks</li>
-                            <li>Employment verification</li>
-                            <li>Reference checks</li>
-                            <li>Rental history review</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <div class="service-card h-100">
-                        <div class="card-icon">
-                            <i class="bi bi-cash-coin"></i>
-                        </div>
-                        <h3>Financial Management</h3>
-                        <ul class="list-unstyled">
-                            <li>Rent collection</li>
-                            <li>Monthly statements</li>
-                            <li>Expense tracking</li>
-                            <li>Tax documentation</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <a href="../pages/about-us.html#contact" class="button desktop">Contact us <svg aria-hidden="true" class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+  </header>
+  <main id="main">
+    <section class="intro pad"><span class="label">Sweetome services</span><h1>Property management</h1><p>Choose the support you need, from finding a tenant to arranging a repair.</p></section><nav class="jump pad" aria-label="Service sections"><a href="#owners" class="textlink">For owners <svg aria-hidden="true" class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a href="#tenants" class="textlink">For renters <svg aria-hidden="true" class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></nav>
+    <section class="ledger pad" id="owners">
+      <div><h2>For owners</h2><a href="../pages/about-us.html#contact" class="textlink">Discuss your property <svg aria-hidden="true" class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+      <div><article><span>01</span><div><h3>Property marketing</h3><p>We photograph your home, create virtual tours and share the listing on rental platforms and social media.</p></div></article>
+        <article><span>02</span><div><h3>Tenant screening</h3><p>We review rental history, verify employment, check references and conduct credit checks.</p></div></article>
+        <article><span>03</span><div><h3>Financial management</h3><p>We collect rent, track expenses and send monthly statements. We also prepare documentation for tax time.</p></div></article></div>
     </section>
-
-    <!-- Tenant Services -->
-    <section class="tenant-services py-5 bg-light">
-        <div class="container">
-            <h2 class="text-center mb-5">For Tenants</h2>
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-4">
-                    <div class="service-card h-100">
-                        <div class="card-icon">
-                            <i class="bi bi-tools"></i>
-                        </div>
-                        <h3>Maintenance Support</h3>
-                        <ul class="list-unstyled">
-                            <li>24/7 emergency service</li>
-                            <li>Online maintenance requests</li>
-                            <li>Scheduled inspections</li>
-                            <li>Preventive maintenance</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <div class="service-card h-100">
-                        <div class="card-icon">
-                            <i class="bi bi-credit-card"></i>
-                        </div>
-                        <h3>Easy Payments</h3>
-                        <ul class="list-unstyled">
-                            <li>Online rent payment</li>
-                            <li>Multiple payment options</li>
-                            <li>Automatic payments</li>
-                            <li>Payment tracking</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <div class="service-card h-100">
-                        <div class="card-icon">
-                            <i class="bi bi-chat-dots"></i>
-                        </div>
-                        <h3>Communication</h3>
-                        <ul class="list-unstyled">
-                            <li>Tenant portal access</li>
-                            <li>Quick response times</li>
-                            <li>Regular updates</li>
-                            <li>Community notices</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Call to Action -->
-    <section class="cta-section py-5 bg-primary text-white">
-        <div class="container text-center">
-            <h2 class="mb-4">Ready to Get Started?</h2>
-            <p class="lead mb-4">Contact us today to learn more about our property management services</p>
-            <a href="about-us.html" class="btn btn-light btn-lg">Contact Us</a>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer bg-dark text-white py-4">
-        <div class="row">
-            <div class="col-12 text-center">
-                <small>&copy; <span id="copyright-year"></span> Sweetome (Vancouver) Property Operation and Management Corp. All rights reserved.</small>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Custom JS -->
-    <script src="../js/main.js"></script>
+    <section class="ledger pad" id="tenants">
+      <div><h2>For renters</h2><a href="../pages/rental-request.html" class="textlink">Request a rental <svg aria-hidden="true" class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+      <div><article><span>01</span><div><h3>Maintenance support</h3><p>Request repairs online and get emergency support 24/7. We also schedule inspections and preventive maintenance.</p></div></article>
+        <article><span>02</span><div><h3>Rent payments</h3><p>Choose a payment method, set up automatic payments and track rent online.</p></div></article>
+        <article><span>03</span><div><h3>Communication</h3><p>Use the tenant portal to reach our team and keep up with property updates and community notices.</p></div></article></div>
+    </section><section class="call pad"><div><span class="label">Get in touch</span><h2>Have a property in mind?</h2></div><a href="../pages/about-us.html#contact" class="button">Contact us <svg aria-hidden="true" class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></section>
+  </main>
+  <footer class="pad">
+    <a href="../index.html" class="brand"><img src="../images/Sweetome_logo-removebg.png" width="1046" height="238" alt="Sweetome"></a>
+    <address>170-422 Richards St<br>Vancouver, BC V6B 2Z4</address>
+    <div><a href="tel:+16045600186">(604) 560-0186</a><br><a href="mailto:info@thesweetome.com">info@thesweetome.com</a></div>
+    <a href="#top" class="back">Back to top <svg aria-hidden="true" class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+    <small>© <span id="year">2026</span> Sweetome (Vancouver) Property Operation and Management Corp. All rights reserved.</small>
+  </footer>
+  <script src="../js/site.js"></script>
 </body>
-</html> 
+</html>
